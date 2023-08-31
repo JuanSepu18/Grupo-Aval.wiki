@@ -12,12 +12,17 @@ Frase motivacional: No soy bobo soy asi
 
 ## ![image](https://github.com/Yarce21/Grupo-Aval/assets/94190445/09d25196-5db1-47ae-8135-c2806f471420)
 
-Juan Esteban Sepúlveda Tapias, es un estudiante de Ingeniería de sistemas de sexto semestre de la Universidad Industrial de Santander, nacido en la ciudad de Bucaramanga.
+Juan Esteban Sepúlveda Tapias, es un estudiante de Ingeniería de sistemas de sexto semestre de la Universidad Industrial de Santander, nacido en la ciudad de Bucaramanga, donde ha vivido toda su vida, egresado del Colegio Franciscano del Virrey Solís de Bucaramanga, le gusta desempeñarse en equipo, donde busca asumir el rol de líder si las condiciones y su capacitación personal se lo permiten, además, a lo largo de su carrera ha demostrado un interés claro por temas de management y gerencia de proyectos, en redes   
+
 Información importante:
-https://www.linkedin.com/in/juan-esteban-sep%C3%BAlveda-tapias-136984270/
-Nivel: Sexto semestre
-Hobbie: Atlético Bucaramanga
-Frase de gusto profesional: Apasionado por las redes de computadores y la inteligencia artificial.
+https://www.linkedin.com/in/juan-esteban-sep%C3%BAlveda-tapias-136984270/  
+
+Nivel: Sexto semestre  
+
+Hobbie: Atlético Bucaramanga  
+
+Frase de gusto profesional: Apasionado por las redes de computadores y la inteligencia artificial.  
+
 
 # Daniel Robles
 
