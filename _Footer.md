@@ -23,7 +23,7 @@ Frase de gusto profesional: Apasionado por las redes de computadores y la inteli
 
 ## ![image](https://github.com/Yarce21/Grupo-Aval/assets/94190445/72f243ae-e89c-40d6-8f0a-133204e95e5e)
 
-Jorge Daniel Robles Ardila es un estudiante de sexto semestre de la Universidad Industrial de Santander en la ciudad de Bucaramanga.
+Jorge Daniel Robles Ardila, estudiante de sexto semestre de la Universidad Industrial de Santander en la ciudad de Bucaramanga.
 Perfil Profesional: https://www.linkedin.com/in/jorge-daniel-robles-ardila-38b984274/
 Es un apasionado por la aviación y la informática, con hobbies deportivos en atletismo, realizando sus ocupaciones con responsabilidad y vocación.
 
