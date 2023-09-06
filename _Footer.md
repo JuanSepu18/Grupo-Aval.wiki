@@ -42,8 +42,7 @@ Estudiante entusiasta y un apasionado por la aviación y la informática, con ho
 
 ## ![image](https://github.com/Yarce21/Grupo-Aval/assets/94190445/fa4a97eb-51fe-4a9d-8fb1-fde692b5e278)
 
-Santiago Yarce Prince, estudiante de ingeniería de sistemas en la Universidad Industrial De Santander, nacido en Ocaña Norte de Santander , me gusta mucho los deportes y las actividades físicas, soy un apasionado en aprender todos los días algo nuevo y que me sirvas para mi vida.
-Información importante.
+Santiago Yarce Prince, un estudiante de sexto semestre de ingeniería de sistemas en la Universidad Industrial de Santander, orgulloso de mi lugar de origen en Ocaña, Norte de Santander. Mi pasión por los deportes y las actividades físicas me ha enseñado la importancia del trabajo en equipo, la disciplina y la perseverancia en la vida. Además, mi constante deseo de aprender y crecer personalmente me motiva a buscar nuevas oportunidades para adquirir conocimientos y habilidades que enriquezcan mi vida y mi futuro como ingeniero de sistemas. Estoy emocionado por lo que el futuro me depara y por seguir aprendiendo cada día.
 Nivel: sexto semestre.
 Hobbies: Escuchar música.
 Frase de gusto profesional: "El único fracaso que tienes en la vida son los limites que te pones."
