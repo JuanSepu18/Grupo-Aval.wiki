@@ -34,9 +34,9 @@ Frase de gusto profesional: "La grandeza nace de pequeños comienzos".
 
 ## ![image](https://github.com/Yarce21/Grupo-Aval/assets/94190445/72f243ae-e89c-40d6-8f0a-133204e95e5e)
 
-Jorge Daniel Robles Ardila, estudiante de sexto semestre de la Universidad Industrial de Santander para la carrera de pregrado de Ingeniería de sistemas en la ciudad de Bucaramanga, Santander. Egresado del Instituto Integrado Francisco Serrano Muñoz con técnico en sistemas del Servicio Nacional de Aprendizaje SENA. Activo en redes sociales y en aplicaciones laborales y del área de la informática.
+Jorge Daniel Robles Ardila, estudiante de sexto semestre de la Universidad Industrial de Santander para la carrera de pregrado de Ingeniería de sistemas en la ciudad de Bucaramanga, Santander. Proveniente de la ciudad de Floridablanca, lugar de nacimiento, y residencia actual en el municipio de Girón, tiene una trayectoria académica notable y marcada por el desempeño optimo e investigativo en áreas de mantenimiento y tecnología. Egresado del Instituto Integrado Francisco Serrano Muñoz del municipio de Girón con técnico en sistemas del Servicio Nacional de Aprendizaje SENA, curso el cual le permitió desarrollar sus habilidades informáticas con diferentes herramientas de computo y de mantenimiento de software, con alcance en áreas de la ofimática, mantenimiento de hardware y redes de computadoras. Se destaca por tener un estado activo en redes sociales y en aplicaciones laborales y del área de la informática, con objetivos de desarrollo y laborales.
 Perfil Profesional: https://www.linkedin.com/in/jorge-daniel-robles-ardila-38b984274/
-Estudiante entusiasta Es un apasionado por la aviación y la informática, con hobbies deportivos en atletismo, realizando sus ocupaciones con responsabilidad y vocación.
+Estudiante entusiasta y un apasionado por la aviación y la informática, con hobbies deportivos en atletismo, realizando sus ocupaciones con responsabilidad y vocación.
 
 # Santiago Yarce Prince
 
