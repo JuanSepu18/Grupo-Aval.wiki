@@ -51,7 +51,7 @@ Frase de gusto profesional: "El único fracaso que tienes en la vida son los lim
 # Miguel Fernando Pimiento Escobar
 
 ## 
-![Imagen de WhatsApp 2023-08-24 a las 09 46 00](https://github.com/JuanSepu18/Los-Cauchos-de-Arquitectura/assets/94190445/2e7f8bc9-790a-4f6a-b4c5-723a7be0aa32)
+![foto](https://github.com/JuanSepu18/Grupo-Aval/assets/121907968/f76d370c-caa1-466e-b434-b5e20f9e376c)
 
 Soy Miguel Fernando Pimiento Escobar, un estudiante de Ingeniería de Sistemas con un ardiente entusiasmo por la ciberseguridad y una apreciación por dos mundos muy diferentes pero igualmente apasionantes: los deportes de contacto y la inteligencia artificial.
 
