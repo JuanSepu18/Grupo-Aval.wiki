@@ -53,9 +53,17 @@ Frase de gusto profesional: "El único fracaso que tienes en la vida son los lim
 ## 
 ![Imagen de WhatsApp 2023-08-24 a las 09 46 00](https://github.com/JuanSepu18/Los-Cauchos-de-Arquitectura/assets/94190445/2e7f8bc9-790a-4f6a-b4c5-723a7be0aa32)
 
-Estudiante de ingeniería de sistemas de la universidad industrial de Santander (UIS), originario de Bucaramanga, Santander.
+Soy Miguel Fernando Pimiento Escobar, un estudiante de Ingeniería de Sistemas con un ardiente entusiasmo por la ciberseguridad y una apreciación por dos mundos muy diferentes pero igualmente apasionantes: los deportes de contacto y la inteligencia artificial.
+
+Desde el inicio de mi formación académica en el año 2021, mi interés en la ciberseguridad ha ido en aumento. Actualmente, me encuentro en el sexto semestre de mi programa de Ingeniería de Sistemas en la Universidad Industrial de Santander, donde he sido honrado con una beca en reconocimiento a mi destacada excelencia académica y mi firme compromis0.
+
+Mi dedicación a la ciberseguridad se combina con mi amor por los deportes de contacto, donde he aprendido valores como la disciplina, la resiliencia y el trabajo en equipo. Estos principios también son aplicables en el mundo de la ciberseguridad, donde la protección de la información y la respuesta ante amenazas requieren una mentalidad enfocada y una capacidad para adaptarse a situaciones cambiantes.
+
+Además de mi pasión por los deportes de contacto, también me cautiva el vasto potencial de la inteligencia artificial. Mi deseo de comprender cómo esta tecnología puede mejorar la seguridad cibernética y cambiar la forma en que interactuamos con el mundo digital me motiva a explorar la intersección entre la inteligencia artificial y la ciberseguridad.
+
+Si bien mi experiencia en ciberseguridad es aún incipiente, estoy decidido a crecer y contribuir de manera significativa en esta disciplina esencial para la seguridad en el mundo digital actual. Estoy emocionado por la oportunidad de fusionar mis intereses y la inteligencia artificial.
 Información importante: https://www.linkedin.com/in/miguel-fernando-pimiento-escobar-a11324221
 Nivel: sexto semestre
 Hobbie: Deportes de contacto
-Frase de gusto profesional: gran interés en inteligencia artificial y seguridad informática
+Frase de gusto profesional: "La diversidad de experiencias hace que mi viaje sea sabroso y encuentro belleza en lo extraordinario de cada momento de la vida"
 
