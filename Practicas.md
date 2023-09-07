@@ -3,7 +3,7 @@
 
 |Proyectos|Archivo|
 |:-:|:-:|
-|Proyecto 1|[de clic aqui](https://github.com/jorge1b3/G_Poject/tree/main/practicas/01)|
+|Proyecto 1|[Enlace](https://github.com/JuanSepu18/Grupo-Aval/tree/main/Practica_1)|
 |Proyecto 2|2|
 |Proyecto 3|2|
 |Proyecto 4|2|
