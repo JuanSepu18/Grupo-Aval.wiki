@@ -63,7 +63,10 @@ Además de mi pasión por los deportes de contacto, también me cautiva el vasto
 
 Si bien mi experiencia en ciberseguridad es aún incipiente, estoy decidido a crecer y contribuir de manera significativa en esta disciplina esencial para la seguridad en el mundo digital actual. Estoy emocionado por la oportunidad de fusionar mis intereses y la inteligencia artificial.
 Información importante: https://www.linkedin.com/in/miguel-fernando-pimiento-escobar-a11324221
+
 Nivel: sexto semestre
+
 Hobbie: Deportes de contacto
+
 Frase de gusto profesional: "La diversidad de experiencias hace que mi viaje sea sabroso y encuentro belleza en lo extraordinario de cada momento de la vida"
 
