@@ -5,5 +5,5 @@
 |:-:|:-:|
 |Practica 1, Introducción a nand2tetris|[Enlace](https://github.com/JuanSepu18/Grupo-Aval/tree/main/Practica_1)|
 |Practica 2, Aritmética Booleana y Lógica Secuencial|[Enlace](https://github.com/JuanSepu18/Grupo-Aval/tree/main/Practica_2)|
-|Practica 3|Enlace|
+|Practica 3, Lenguaje de Máquina y Arquitectura de Computadores|[Enlace](https://github.com/JuanSepu18/Grupo-Aval/tree/main/Practica_3)|
 |Practica 4|Enlace|
