@@ -1,5 +1,5 @@
 # Prácticas
-## Bienvenido! Este espacio está destinado a ubicar todas las prácticas a realizar durante el semestre.
+## Bienvenido! En este espacio se encuentran todas las prácticas realizadas durante el semestre.
 
 |Proyectos|Enlace directo|
 |:-:|:-:|
@@ -9,3 +9,4 @@
 |Practica 4, Ensamblador|[Enlace](https://github.com/JuanSepu18/Grupo-Aval/tree/main/Practica_4)|
 |Practica 5, Máquina Virtual I - Aritmética de Pila y Máquina Virtual II - Control de Programa|[Enlace](https://github.com/JuanSepu18/Grupo-Aval/tree/main/Practica_5)|
 |Practica 6, Programación de alto nivel|[Enlace](https://github.com/JuanSepu18/Grupo-Aval/tree/main/Practica_6)|
+|Practica 7, Ética Profesional como Ingenieros de Sistemas|[Enlace](https://github.com/JuanSepu18/Grupo-Aval/tree/main/Practica_7)|
